@@ -1,6 +1,6 @@
 Welcome to the PHP wiki!
 
-安装ThinkPHP
+
 ThinkPHP5的环境要求如下：
 PHP >= 5.4.0
 PDO PHP Extension
